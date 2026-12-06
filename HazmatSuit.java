@@ -1,7 +1,7 @@
 /**
  * This class defines the item HazmatSuit and its uses.
  * @author Yichen Zhao
- * @version PPA Assignment 1: 30/11/2026
+ * @version 2026 version 3.0
  */
 
 public class HazmatSuit extends Item
