@@ -13,8 +13,8 @@ import java.util.Scanner;
  * the known commands, and if the input is not one of the known commands, it
  * returns a command object that is marked as an unknown command.
  * 
- * @author  Michael Kölling and David J. Barnes
- * @version 2016.02.29
+ * @author  Yichen Zhao, Michael Kölling and David J. Barnes
+ * @version 2026 version 3.0
  */
 public class Parser 
 {
