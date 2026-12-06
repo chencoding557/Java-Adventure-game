@@ -5,7 +5,7 @@
  *(i.e. whether the player can carry them or not).
  *
  * @author Yichen Zhao
- * @version PPA Assignment 1: 30/11/2026
+ * @version 2026 version 3.0
  */
 
 public class Item
