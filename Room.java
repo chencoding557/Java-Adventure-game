@@ -12,8 +12,8 @@ import java.util.ArrayList;
  * connected to other rooms via exits.  For each existing exit, the room 
  * stores a reference to the neighboring room.
  * 
- * @author  Michael Kölling and David J. Barnes
- * @version 2016.02.29
+ * @author  Yichen Zhao, Michael Kölling and David J. Barnes
+ * @version 2026 version 3.0
  */
 
 public class Room
