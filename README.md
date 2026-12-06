@@ -4,6 +4,7 @@ Game: Nuclear Aftermath
 A text-based adventure game set in an underground fallout bunker in 2094, built in Java using Object-Oriented Programming principles.
 
 About the Game:
+
 Ten weeks after a devastating nuclear war, you find yourself trapped in a labyrinthine bunker. Your goal is to navigate through rooms, manage your inventory, interact with characters, solve puzzles, and safely reach the **Decontamination Chamber** to escape outside.
 
 Key Features: 
