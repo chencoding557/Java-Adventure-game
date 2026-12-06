@@ -5,8 +5,8 @@
  * This class holds an enumeration of all command words known to the game.
  * It is used to recognise commands as they are typed in.
  *
- * @author  Michael Kölling and David J. Barnes
- * @version 2016.02.29
+ * @author  Yichen Zhao, Michael Kölling and David J. Barnes
+ * @version 2026 version 3.0
  */
 
 public class CommandWords
