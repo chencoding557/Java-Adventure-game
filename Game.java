@@ -14,8 +14,8 @@ import java.util.Random;
  *  rooms, items, creates the parser and starts the game.  It also evaluates and
  *  executes the commands that the parser returns.
  * 
- * @author  Michael Kölling and David J. Barnes
- * @version 2016.02.29
+ * @author  Yichen Zhao, Michael Kölling and David J. Barnes
+ * @version 2026 version 3.0
  */
 
 public class Game 
